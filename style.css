@@ -1,0 +1,777 @@
+/* ==========================================================
+                    GOOGLE FONT
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================================
+                    RESET
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f4f6fb;
+    color:#333;
+    line-height:1.6;
+}
+
+/* ==========================================================
+                    SCROLL BAR
+========================================================== */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#2563eb;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:#ddd;
+}
+
+/* ==========================================================
+                PROGRESS BAR
+========================================================== */
+
+#progress-bar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:0;
+
+    height:5px;
+
+    background:#2563eb;
+
+    z-index:99999;
+
+    transition:width .2s linear;
+
+}
+
+/* ==========================================================
+                    STICKY NAVBAR
+========================================================== */
+
+#navbar{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+    transition:.4s;
+
+}
+
+.nav-container{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:white;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+/* Navbar Background after Scroll */
+
+#navbar.scrolled{
+
+    background:#1e3a8a;
+
+}
+
+#navbar.scrolled .nav-container{
+
+    background:#1e3a8a;
+
+}
+
+#navbar.scrolled .nav-link{
+
+    color:white;
+
+}
+
+.logo{
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    color:#2563eb;
+
+}
+
+#navbar.scrolled .logo{
+
+    color:white;
+
+}
+
+/* ==========================================================
+                    NAV LINKS
+========================================================== */
+
+.nav-links{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:35px;
+
+}
+
+.nav-link{
+
+    text-decoration:none;
+
+    color:#333;
+
+    font-weight:500;
+
+    position:relative;
+
+    transition:.3s;
+
+}
+
+/* Hover */
+
+.nav-link:hover{
+
+    color:#2563eb;
+
+}
+
+/* Active Link */
+
+.nav-link.active{
+
+    color:#2563eb;
+
+}
+
+/* Underline Animation */
+
+.nav-link::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:3px;
+
+    background:#2563eb;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover::after{
+
+    width:100%;
+
+}
+
+.nav-link.active::after{
+
+    width:100%;
+
+}
+
+/* ==========================================================
+                    HAMBURGER
+========================================================== */
+
+#menu-btn{
+
+    display:none;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+}
+
+/* ==========================================================
+                    SECTIONS
+========================================================== */
+
+.section{
+
+    min-height:100vh;
+
+    padding:120px 10%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+/* ==========================================================
+                    HOME
+========================================================== */
+
+#home{
+
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #60a5fa);
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.content h1{
+
+    font-size:60px;
+
+    margin-bottom:20px;
+
+}
+
+.content p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    margin-bottom:30px;
+
+}
+
+.content button{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:white;
+
+    color:#2563eb;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.content button:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* ==========================================================
+                    ABOUT
+========================================================== */
+
+#about{
+
+    background:white;
+
+}
+
+#about h2{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================================================
+                    SERVICES
+========================================================== */
+
+#services{
+
+    background:#eef3ff;
+
+}
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:30px;
+
+    width:100%;
+
+}
+
+.card{
+
+    background:white;
+
+    border-radius:15px;
+
+    padding:30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.card i{
+
+    font-size:50px;
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+
+}
+
+.card h3{
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================================================
+                    GALLERY
+========================================================== */
+
+#gallery{
+
+    background:white;
+
+}
+
+.gallery{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+    width:100%;
+
+}
+
+.box{
+
+    height:220px;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:40px;
+
+    border-radius:12px;
+
+    transition:.4s;
+
+}
+
+.box:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* ==========================================================
+                    CONTACT
+========================================================== */
+
+#contact{
+
+    background:#eef3ff;
+
+}
+
+.contact{
+
+    width:100%;
+
+    max-width:700px;
+
+}
+
+.contact h2{
+
+    text-align:center;
+
+    margin-bottom:30px;
+
+    font-size:40px;
+
+}
+
+.contact form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.contact input,
+.contact textarea{
+
+    padding:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:8px;
+
+    outline:none;
+
+    font-size:16px;
+
+}
+
+.contact textarea{
+
+    resize:none;
+
+    height:180px;
+
+}
+
+.contact button{
+
+    padding:15px;
+
+    border:none;
+
+    background:#2563eb;
+
+    color:white;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    transition:.3s;
+
+}
+
+.contact button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ==========================================================
+                    FOOTER
+========================================================== */
+
+footer{
+
+    background:#111827;
+
+    color:white;
+
+    text-align:center;
+
+    padding:25px;
+
+}
+/* ==========================================================
+                    RESPONSIVE NAVBAR
+========================================================== */
+
+@media (max-width:992px){
+
+    #menu-btn{
+
+        display:block;
+
+        color:#2563eb;
+
+    }
+
+    #navbar.scrolled #menu-btn{
+
+        color:white;
+
+    }
+
+    .nav-links{
+
+        position:absolute;
+
+        top:80px;
+
+        left:-100%;
+
+        width:100%;
+
+        background:white;
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:30px;
+
+        padding:35px 0;
+
+        transition:.4s;
+
+        box-shadow:0 10px 20px rgba(0,0,0,.15);
+
+    }
+
+    #navbar.scrolled .nav-links{
+
+        background:#1e3a8a;
+
+    }
+
+    .nav-links.active{
+
+        left:0;
+
+    }
+
+}
+
+/* ==========================================================
+                    TABLET
+========================================================== */
+
+@media(max-width:768px){
+
+    .content h1{
+
+        font-size:42px;
+
+    }
+
+    .content p{
+
+        font-size:16px;
+
+    }
+
+    #about h2{
+
+        font-size:35px;
+
+    }
+
+    .contact h2{
+
+        font-size:34px;
+
+    }
+
+    .section{
+
+        padding:110px 7%;
+
+    }
+
+}
+
+/* ==========================================================
+                    MOBILE
+========================================================== */
+
+@media(max-width:576px){
+
+    .content h1{
+
+        font-size:34px;
+
+    }
+
+    .content p{
+
+        font-size:15px;
+
+    }
+
+    .content button{
+
+        width:100%;
+
+    }
+
+    .card{
+
+        padding:22px;
+
+    }
+
+    .contact input,
+    .contact textarea{
+
+        font-size:15px;
+
+    }
+
+    .contact button{
+
+        width:100%;
+
+    }
+
+    .gallery{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/* ==========================================================
+                EXTRA ANIMATIONS
+========================================================== */
+
+.card,
+.box,
+button,
+.nav-link,
+.contact input,
+.contact textarea{
+
+    transition:.35s ease;
+
+}
+
+.card:hover{
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+}
+
+.box:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.contact input:focus,
+.contact textarea:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 8px rgba(37,99,235,.25);
+
+}
+
+button:active{
+
+    transform:scale(.97);
+
+}
+
+/* ==========================================================
+                    ACTIVE LINK
+========================================================== */
+
+.nav-link.active{
+
+    font-weight:bold;
+
+}
+
+.nav-link.active::after{
+
+    width:100%;
+
+}
+
+/* ==========================================================
+                NAVBAR HIDE ANIMATION
+========================================================== */
+
+#navbar{
+
+    transform:translateY(0);
+
+}
+
+#navbar.hide{
+
+    transform:translateY(-100%);
+
+}
+
+/* ==========================================================
+                SMOOTH TRANSITIONS
+========================================================== */
+
+body,
+#navbar,
+.nav-container,
+.nav-links,
+.section{
+
+    transition:.4s;
+
+}
